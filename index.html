@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Login Fake</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+
+  <main class="login-container">
+    <h1>Login</h1>
+
+    <form id="login-form" class="form">
+      <input
+        id="user"
+        type="text"
+        placeholder="Usuario"
+        required
+      />
+
+      <input
+        id="password"
+        type="password"
+        placeholder="Contraseña"
+        required
+      />
+
+      <button type="submit">Iniciar sesión</button>
+    </form>
+
+    <p id="estado">Estado: No logueado</p>
+  </main>
+
+  <script src="js/scrypt.js"></script>
+</body>
+</html>
